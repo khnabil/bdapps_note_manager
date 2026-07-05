@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217326263101",
+    "project_id": "bdapps-note-management",
+    "storage_bucket": "bdapps-note-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217326263101:android:0cc4f7d8ae07cd61018354",
+        "android_client_info": {
+          "package_name": "com.example.bdapps_note_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxzBYCBfZRUKLL0BkU5wDChBIeS81kdGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
